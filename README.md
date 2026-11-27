@@ -16,6 +16,13 @@
 </p>
 
 <p align="center">
+  <a href="https://www.legendclient.com.br/"><b>Site</b></a> ·
+  <a href="https://github.com/petadeteta22/legend-online-by-peta/releases/latest"><b>Última versão</b></a> ·
+  <a href="CHANGELOG.md"><b>Histórico de versões</b></a> ·
+  <a href="SECURITY.md"><b>Segurança</b></a>
+</p>
+
+<p align="center">
   <img src="https://www.legendclient.com.br/img/v41-inicio-1440.webp" width="860" alt="Tela inicial do launcher">
 </p>
 

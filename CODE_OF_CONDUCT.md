@@ -1,12 +1,23 @@
-# 📜 Código de Conduta da Comunidade — LegendClient
+# Código de conduta
 
-## Nosso Compromisso
-Como desenvolvedores e membros da comunidade do **LegendClient**, estamos comprometidos em promover um ambiente livre de assédio, respeitoso e acolhedor para todos os jogadores de Legend Online, Wartune e Legend Remake, independentemente de nível no jogo, servidor ou experiência técnica.
+Este repositório é um lugar para relatar problemas e conversar sobre o **Legend Online By Peta**. Para continuar sendo útil para todo mundo, valem algumas regras simples.
 
-## Diretrizes de Convivência
-- **Respeito e Cortesia:** Trate todos os membros com educação nas *Discussions*, *Issues* e nos canais de comunicação da comunidade.
-- **Críticas Construtivas:** Mantenha o foco na resolução de problemas e na melhoria do software ao reportar falhas ou discutir recursos.
-- **Proibição de Spam e Conteúdo Malicioso:** Não é tolerado o envio de links suspeitos, arquivos executáveis não verificados ou divulgação não autorizada.
+## O que se espera
 
-## Aplicação
-Anotações ou comportamentos que violem este código de conduta em espaços do repositório serão removidos pelos moderadores.
+- Respeito com todos, qualquer que seja o nível no jogo, o servidor, a guilda ou o idioma.
+- Crítica é bem-vinda quando fala do launcher, não de pessoas.
+- Relatos claros e em boa-fé: o que aconteceu, onde e como repetir.
+
+## O que não é aceito
+
+- Ofensas, ameaças, preconceito ou assédio de qualquer tipo.
+- Expor dados de outras pessoas: logins, senhas, conversas, nomes reais.
+- Links suspeitos, arquivos executáveis ou cópias modificadas do launcher.
+- Propaganda, spam ou divulgação de servidores piratas.
+- Pedidos de recursos para trapacear, comprar itens ou prejudicar outros jogadores.
+
+## O que acontece
+
+Comentários e Issues que quebrem estas regras são editados ou apagados. Em casos repetidos ou graves, a pessoa é bloqueada no repositório.
+
+Viu algo que quebra estas regras? Avise pelo e-mail **peta.contato@outlook.com**.

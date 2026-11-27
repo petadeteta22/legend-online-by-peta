@@ -1,18 +1,28 @@
-# 🛡️ Política de Segurança — LegendClient
+# Segurança
 
-A segurança e a privacidade das credenciais da comunidade de **Legend Online**, **Wartune** e **Legend Remake** são prioridades fundamentais no desenvolvimento do **LegendClient**.
+O **Legend Online By Peta** guarda logins de jogo no seu PC, então segurança aqui é levada a sério. Esta página explica o que o launcher faz com os seus dados e como avisar se você achar um problema.
 
-## 🔒 Arquitetura de Segurança de Dados
-- **Armazenamento de Senhas Local:** O LegendClient **não** armazena credenciais em servidores remotos próprios. Todas as senhas salvas são mantidas exclusivamente no computador do usuário.
-- **Criptografia Windows DPAPI:** A retenção de senhas utiliza a API de Proteção de Dados nativa do SO (`Data Protection API - DPAPI`), garantindo que os dados fiquem inacessíveis para outras contas do Windows ou softwares terceiros.
-- **Comunicação Segura:** Todas as chamadas de autenticação e requisições aos servidores oficiais da 7Road, Oasis Games e parceiros utilizam estritamente o protocolo cifrado **HTTPS/TLS**.
-- **Execução do Flash ActiveX:** O componente Flash é executado em escopo local e contido (`registration-free`), sem modificação do Registro do Windows.
+## O que o launcher faz com os seus dados
 
-## 🚨 Reportando Vulnerabilidades
-Caso encontre qualquer falha de segurança, problema no armazenamento de sessão ou comportamento suspeito no cliente:
+- **Senhas:** ficam só no seu computador, protegidas pelo próprio Windows (DPAPI), ligadas à sua conta do Windows. Não vão para nenhum servidor do launcher e só são digitadas na página de login oficial do jogo.
+- **Contas de outros launchers:** a importação só acontece quando você pede ou aceita, só das contas que você escolher, e nada sai do PC.
+- **Atualizações:** só vêm das Releases deste repositório. A lista de versões tem assinatura digital, e o arquivo baixado precisa bater com o código SHA-256 dessa lista antes de ser instalado. Se a troca falhar, a versão anterior volta.
+- **Alto FPS:** muda só o número de quadros do Flash que o launcher abriu no seu PC. Não injeta código, não mexe em outros programas, nos dados do jogo nem na conexão.
+- **Conexões:** os sites oficiais do jogo, estas Releases e o site do launcher (lista de atualizações, licença de apoiador e o feedback que você decidir mandar).
+- **Registro técnico:** fica no seu PC e só sai se você mesmo enviar pelo Feedback.
 
-1. **Não abra uma Issue pública** para tratar de potenciais vulnerabilidades de segurança.
-2. Envie os detalhes técnicos com passos para reprodução diretamente pelo canal oficial do criador no YouTube: [@PetaLegend](https://youtube.com/@petalegend) ou acesse o formulário no [Site Oficial](https://www.legendclient.com.br/).
+## Versões que recebem correção
 
----
-*Agradecemos por ajudar a manter a comunidade do LegendClient segura!*
+Só a versão mais recente. As atualizações chegam a todos pelo próprio launcher, então a correção de um problema de segurança sempre sai numa versão nova.
+
+## Como avisar sobre uma falha
+
+Achou uma falha de segurança, um jeito de alguém ler as senhas salvas ou uma cópia falsa do launcher circulando?
+
+1. **Não abra uma Issue pública.** Uma falha descrita em público pode ser usada contra outros jogadores antes de ser corrigida.
+2. Mande os detalhes para **peta.contato@outlook.com**, com os passos para reproduzir, a versão do launcher e, se puder, prints.
+3. Você recebe uma resposta assim que eu conseguir analisar. Quando a correção sair, aviso por lá.
+
+## Cópias falsas
+
+Baixe só pelo site [www.legendclient.com.br](https://www.legendclient.com.br/) ou pelas [Releases](https://github.com/petadeteta22/legend-online-by-peta/releases). O launcher nunca pede a sua senha fora da tela de login do jogo. Se alguém te mandar o launcher por outro caminho, não abra e me avise.
